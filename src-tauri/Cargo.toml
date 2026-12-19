@@ -1,0 +1,19 @@
+[package]
+name = "yinji-watermark"
+version = "1.0.0"
+description = "合成专用 · 水印相机"
+authors = ["Yinji"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+rfd = "0.15"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.56"
